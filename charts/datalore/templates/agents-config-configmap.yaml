@@ -47,8 +47,6 @@ data:
                         - SYS_RESOURCE
                     seccompProfile:
                       type: Unconfined
-                    appArmorProfile:
-                      type: Unconfined
                   env:
                     - name: MAX_HEAP_SIZE
                       value: 512m
