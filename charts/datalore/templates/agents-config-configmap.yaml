@@ -39,7 +39,16 @@ data:
                   image: {{ include "datalore.agentImage.repository" $ }}:{{ include "datalore.agentImage.version" . }}
                   imagePullPolicy: {{ .Values.agentImage.pullPolicy }}
                   securityContext:
-                    privileged: true
+                    privileged: false
+                    capabilities:
+                      add:
+                        - CHECKPOINT_RESTORE
+                        - SYS_PTRACE
+                        - SYS_RESOURCE
+                    seccompProfile:
+                      type: Unconfined
+                    appArmorProfile:
+                      type: Unconfined
                   env:
                     - name: MAX_HEAP_SIZE
                       value: 512m
