@@ -2,6 +2,15 @@ apiVersion: v1
 entries:
   datalore:
   - apiVersion: v2
+    appVersion: "2026.5"
+    created: "2026-12-08T15:59:39.189534+01:00"
+    digest: aecee12d294686f43518b8aedda9f21d0936e57bc7c21370b828d45829e4b770
+    name: datalore
+    type: application
+    urls:
+    - https://jetbrains.github.io/datalore-configs/charts/datalore-0.2.49.tgz
+    version: 0.2.49
+  - apiVersion: v2
     appVersion: 2026.4.2
     created: "2026-11-20T16:10:23.773212+01:00"
     digest: 9d9a2b0a09ab194742dd782a90f6ab35f8f3deecda5b956c77b6507606fbb210
@@ -453,6 +462,15 @@ entries:
     version: 0.1.0
   hub:
   - apiVersion: v2
+    appVersion: 2026.3.2121
+    created: "2026-12-08T15:59:39.202433+01:00"
+    digest: d01a5f6e8d77809ae79c8d03157a48cc43f595d8b6a0975f198d29147d2ea940
+    name: hub
+    type: application
+    urls:
+    - https://jetbrains.github.io/datalore-configs/charts/hub-0.2.49.tgz
+    version: 0.2.49
+  - apiVersion: v2
     appVersion: 2026.2.52586
     created: "2026-11-20T16:10:23.784058+01:00"
     digest: 5f4bcdb53e8dc3c4628a3dc2581bbf0fe4ced9807aab585c5bf5095d3b445438
@@ -893,4 +911,4 @@ entries:
     urls:
     - https://jetbrains.github.io/datalore-configs/charts/hub-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-20T16:10:23.756959+01:00"
+generated: "2026-12-08T15:59:39.16945+01:00"
